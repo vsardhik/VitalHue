@@ -138,7 +138,3 @@ Feel free to explore the code for learning purposes.
 
 ---
 
-## Author
-
-Made with ❤️ in India.
-Built for the Swift Student Challenge 2026 using SwiftUI + HealthKit + iOS 26 Liquid Glass.
